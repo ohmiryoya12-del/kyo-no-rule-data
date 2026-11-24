@@ -1070,5 +1070,20 @@
     "active": false,
     "text": "片足で立って、フラミンゴのきもちになってみる。",
     "authorName": "おかね"
+  },
+  {
+    "id": "rule-207",
+    "active": false,
+    "text": "「自家製」をみつける。"
+  },
+  {
+    "id": "rule-208",
+    "active": false,
+    "text": "シャワーの温度を一度下げてみる。"
+  },
+  {
+    "id": "rule-209",
+    "active": false,
+    "text": "凛とした佇まいのものをみつける。"
   }
 ]
