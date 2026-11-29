@@ -1090,5 +1090,11 @@
     "id": "rule-210",
     "active": false,
     "text": "目撃した鳩の数を数える。"
+  },
+  {
+    "id": "rule-211",
+    "active": false,
+    "text": "部屋にあるいらないものを1つ捨てる。",
+    "authorName": "そこ"
   }
 ]
