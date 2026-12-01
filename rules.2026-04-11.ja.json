@@ -1096,5 +1096,10 @@
     "active": false,
     "text": "部屋にあるいらないものを1つ捨てる。",
     "authorName": "そこ"
+  },
+  {
+    "id": "rule-212",
+    "active": false,
+    "text": "今日の自分の服と同じ色のものを探す。"
   }
 ]
