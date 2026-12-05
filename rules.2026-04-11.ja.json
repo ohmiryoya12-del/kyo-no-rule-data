@@ -1116,5 +1116,40 @@
     "id": "rule-215",
     "active": false,
     "text": "3人で同時にジャンプしてみる。"
+  },
+  {
+    "id": "rule-216",
+    "active": false,
+    "text": "今から習いたい習い事を考える。"
+  },
+  {
+    "id": "rule-217",
+    "active": false,
+    "text": "道で50人を追い抜く。"
+  },
+  {
+    "id": "rule-218",
+    "active": false,
+    "text": "紫色の看板の写真を撮る。"
+  },
+  {
+    "id": "rule-219",
+    "active": false,
+    "text": "パントマイムをやってみる。"
+  },
+  {
+    "id": "rule-220",
+    "active": false,
+    "text": "398円のものを探す。"
+  },
+  {
+    "id": "rule-221",
+    "active": false,
+    "text": "家の中にいくつコンセントがあるか数える。"
+  },
+  {
+    "id": "rule-222",
+    "active": false,
+    "text": "電車に手を振る。"
   }
 ]
