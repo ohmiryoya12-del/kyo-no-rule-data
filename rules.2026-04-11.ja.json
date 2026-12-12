@@ -1151,5 +1151,10 @@
     "id": "rule-222",
     "active": false,
     "text": "電車に手を振る。"
+  },
+  {
+    "id": "rule-223",
+    "active": false,
+    "text": "全力で坂を駆け上がる。"
   }
 ]
