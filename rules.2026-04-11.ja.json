@@ -1156,5 +1156,11 @@
     "id": "rule-223",
     "active": false,
     "text": "全力で坂を駆け上がる。"
+  },
+  {
+    "id": "rule-224",
+    "active": false,
+    "text": "野良猫に敬礼する。",
+    "authorName": "ふりんじ"
   }
 ]
