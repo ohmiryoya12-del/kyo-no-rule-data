@@ -1162,5 +1162,15 @@
     "active": false,
     "text": "野良猫に敬礼する。",
     "authorName": "ふりんじ"
+  },
+  {
+    "id": "rule-225",
+    "active": false,
+    "text": "SNSのアイコンを見直す。"
+  },
+  {
+    "id": "rule-226",
+    "active": false,
+    "text": "何かのモノマネを習得する。"
   }
 ]
