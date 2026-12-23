@@ -1213,5 +1213,10 @@
     "id": "rule-234",
     "active": false,
     "text": "クリスマスツリーを撫でてみる。"
+  },
+  {
+    "id": "rule-235",
+    "active": false,
+    "text": "なりたい苗字を考える。"
   }
 ]
