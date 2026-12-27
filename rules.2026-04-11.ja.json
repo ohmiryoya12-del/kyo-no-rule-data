@@ -1218,5 +1218,26 @@
     "id": "rule-235",
     "active": false,
     "text": "なりたい苗字を考える。"
+  },
+  {
+    "id": "rule-236",
+    "active": false,
+    "text": "「寒い」禁止。"
+  },
+  {
+    "id": "rule-237",
+    "active": false,
+    "text": "スマホの画面をきれいに拭く。"
+  },
+  {
+    "id": "rule-238",
+    "active": false,
+    "text": "出かけるとき、ドアを出たら家に向かって一礼する。",
+    "authorName": "ふりんじ"
+  },
+  {
+    "id": "rule-239",
+    "active": false,
+    "text": "今年撮った写真のナンバーワンを決める。"
   }
 ]
