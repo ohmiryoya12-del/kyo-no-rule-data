@@ -1239,5 +1239,10 @@
     "id": "rule-239",
     "active": false,
     "text": "今年撮った写真のナンバーワンを決める。"
+  },
+  {
+    "id": "rule-240",
+    "active": false,
+    "text": "初夢を記録にのこす。"
   }
 ]
