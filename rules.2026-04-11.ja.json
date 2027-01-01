@@ -1249,5 +1249,11 @@
     "id": "rule-241",
     "active": false,
     "text": "上着をかっこよく着てみる。"
+  },
+  {
+    "id": "rule-242",
+    "active": false,
+    "text": "着てる服がどこで作られたか見てみる。",
+    "authorName": "うまいチャーハン"
   }
 ]
