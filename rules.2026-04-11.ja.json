@@ -1244,5 +1244,10 @@
     "id": "rule-240",
     "active": false,
     "text": "初夢を記録にのこす。"
+  },
+  {
+    "id": "rule-241",
+    "active": false,
+    "text": "上着をかっこよく着てみる。"
   }
 ]
