@@ -1255,5 +1255,10 @@
     "active": false,
     "text": "着てる服がどこで作られたか見てみる。",
     "authorName": "うまいチャーハン"
+  },
+  {
+    "id": "rule-243",
+    "active": false,
+    "text": "左右で違う靴下をはいてみる。"
   }
 ]
